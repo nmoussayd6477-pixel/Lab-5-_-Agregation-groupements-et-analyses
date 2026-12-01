@@ -1,1 +1,25 @@
 # Lab-5-_-Agregation-groupements-et-analyses
+ ## 1. Rappel du schéma de données:
+
+ <img width="1915" height="1009" alt="image" src="https://github.com/user-attachments/assets/5f398057-f5bf-4905-9ce7-a8bafb25ac6a" />
+
+ ## 2. Les fonctions d'agrégation de base:
+
+ <img width="959" height="497" alt="image" src="https://github.com/user-attachments/assets/35808e0a-5478-4ac6-860f-4b31549a6054" />
+
+ ## 3. La clause GROUP BY : segmenter les données:
+
+ <img width="956" height="482" alt="image" src="https://github.com/user-attachments/assets/4410aa9a-5851-4a04-86e6-a6b155297336" />
+
+ ## 4.Filtrer les groupes avec HAVING:
+
+ <img width="947" height="499" alt="image" src="https://github.com/user-attachments/assets/52dce38d-7a1d-4a04-855a-5534dbeb614a" />
+
+ ## 5.Agrégations avec jointures complexe:
+
+ 
+
+
+
+ 
+
