@@ -17,6 +17,18 @@
 
  ## 5.Agrégations avec jointures complexe:
 
+ <img width="958" height="502" alt="image" src="https://github.com/user-attachments/assets/0b978068-1096-4d1a-91ce-7a7a04323b2c" />
+
+ ## 6. Sous-requêtes et agrégations:
+
+ <img width="959" height="497" alt="image" src="https://github.com/user-attachments/assets/af32e693-3125-404d-89d9-c9bd39e41dce" />
+
+ ## 7.Fonctions d'agrégation avancées:
+
+ 
+
+
+
  
 
 
