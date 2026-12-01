@@ -25,6 +25,31 @@
 
  ## 7.Fonctions d'agrégation avancées:
 
+ <img width="954" height="500" alt="image" src="https://github.com/user-attachments/assets/bb802244-de63-40a2-9ed0-e0a6c17f1458" />
+
+ ## 8.Exercice — Rapport mensuel d'activité d'emprunts:
+
+<img width="956" height="499" alt="image" src="https://github.com/user-attachments/assets/66b9366d-c6cf-495e-a38d-c0424a500776" />
+
+
+ ## 9.Exercice — Analyse des membres les plus actifs:
+
+ <img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/ea7e4772-016f-4ee8-9de4-370a9a9ca291" />
+
+ ## 10. Optimisation des requêtes d'agrégation:
+
+ <img width="950" height="497" alt="image" src="https://github.com/user-attachments/assets/cd613942-cf22-4e72-9c65-771090557923" />
+
+ ## 11.Gestion des valeurs NULL dans les agrégations:
+
+ <img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/71d2085a-cea0-4cfc-85a6-844c66ad6f4b" />
+ 
+
+
+
+
+
+
  
 
 
